@@ -16,7 +16,7 @@ import java.time.OffsetDateTime;
 @TableName(value = "users", schema = "app")
 public class User implements Serializable {
 
-    private static final long serializableVersionUID = 1L;
+    private static final long serialVersionUID = 1L;
 
     @TableId(type = IdType.AUTO)
     private Long id;
