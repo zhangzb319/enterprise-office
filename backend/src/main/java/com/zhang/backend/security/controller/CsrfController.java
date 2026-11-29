@@ -13,4 +13,5 @@ public class CsrfController {
     public CsrfToken csrf(CsrfToken csrfToken) {
         return csrfToken;
     }
+
 }
