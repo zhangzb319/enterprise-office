@@ -25,7 +25,7 @@ public class Department implements Serializable {
 
     private Long parentId;
 
-    private Long leader_id;
+    private Long leaderId;
 
     private String status;
 
