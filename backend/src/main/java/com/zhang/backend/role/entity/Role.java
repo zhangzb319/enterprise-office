@@ -23,15 +23,13 @@ public class Role implements Serializable {
 
     private String name;
 
-    private Long parentId;
+    private String code;
 
-    private Long leaderId;
+    private String description;
 
     private String status;
 
     private OffsetDateTime createdAt;
 
     private OffsetDateTime updatedAt;
-
-    private OffsetDateTime deletedAt;
 }

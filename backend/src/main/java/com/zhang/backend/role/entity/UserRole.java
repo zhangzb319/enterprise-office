@@ -17,7 +17,7 @@ public class UserRole {
 
     private Long roleId;
 
-    private OffsetDateTime createAt;
+    private OffsetDateTime createdAt;
 
     public UserRole(Long userId, Long roleId) {
         this.userId = userId;
