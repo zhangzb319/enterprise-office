@@ -15,7 +15,7 @@ public class UserRegisterDTO {
 
     @NotBlank(message = "用户名不能为空")
     @Size(min = 3, max = 64, message = "用户名长度需在 3 到 64 之间")
-    @Pattern(regexp = "^[a-zA-Z_]+$", message = "用户名只能包含字母数字和下划线")
+    @Pattern(regexp = "^[a-zA-Z_0-9]+$", message = "用户名只能包含字母数字和下划线")
     private String username;
 
     @NotBlank(message = "密码不能为空")

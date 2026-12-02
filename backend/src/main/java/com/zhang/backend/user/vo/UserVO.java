@@ -3,6 +3,7 @@ package com.zhang.backend.user.vo;
 import lombok.*;
 
 import java.time.OffsetDateTime;
+import java.util.List;
 
 @Getter
 @Setter
@@ -11,9 +12,13 @@ import java.time.OffsetDateTime;
 @Builder
 public class UserVO {
 
+    private Long id;
+
+    private List<String> roles;
+
     private Long deptId;
 
-    private String detpName;
+    private String deptName;
 
     private String employeeNo;
 

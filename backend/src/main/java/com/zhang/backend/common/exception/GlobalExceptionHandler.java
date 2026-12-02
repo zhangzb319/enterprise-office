@@ -22,7 +22,7 @@ public class GlobalExceptionHandler {
     public ResponseEntity<Result<Void>> handleMethodArgumentNotValidException(MethodArgumentNotValidException e) {
         String message = e.getBindingResult().getFieldErrors().stream()
                 .map(err -> err.getDefaultMessage() != null ? err.getDefaultMessage() : err.getField() + "不合法")
-                .collect(Collectors.joining(";"));
+                .collect(Collectors.joining("; "));
         return ResponseEntity.status(ResultCode.PARAM_ERROR.getCode()).body(Result.fail(ResultCode.PARAM_ERROR.getCode(), message));
     }
 
@@ -31,5 +31,5 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(ResultCode.PARAM_ERROR.getCode()).body(Result.fail(ResultCode.PARAM_ERROR.getCode(), "请求参数格式不正确"));
     }
 
-    @ExceptionHandler
+    @ExceptionHandler()
 }
