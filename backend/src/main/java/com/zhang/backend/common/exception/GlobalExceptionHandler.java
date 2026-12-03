@@ -62,7 +62,7 @@ public class GlobalExceptionHandler {
 
     @ExceptionHandler(Exception.class)
     public ResponseEntity<Result<Void>> handleException(Exception e) {
-        log.error("系统未处理错误: {}", e.getMessage());
+        log.error("系统未处理错误: {}", e);
         return ResponseEntity.status(ResultCode.INTERNAL_ERROR.getCode()).body(Result.fail(ResultCode.INTERNAL_ERROR.getCode(), "系统内部错误"));
     }
 }

@@ -26,7 +26,7 @@ public class DatabaseUserDetailsService implements UserDetailsService {
     public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
 
         if (!StringUtils.hasText(username)) {
-            throw new IllegalArgumentException("用户名不能为空");
+            throw new UsernameNotFoundException("用户名不能为空");
         }
 
         LambdaQueryWrapper<User> wrapper = new LambdaQueryWrapper<>();
