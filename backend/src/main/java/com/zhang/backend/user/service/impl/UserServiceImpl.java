@@ -2,6 +2,7 @@ package com.zhang.backend.user.service.impl;
 
 import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import com.zhang.backend.common.exception.BusinessException;
+import com.zhang.backend.common.result.ResultCode;
 import com.zhang.backend.user.dto.UserLoginDTO;
 import com.zhang.backend.user.dto.UserRegisterDTO;
 import com.zhang.backend.user.entity.User;
@@ -24,8 +25,10 @@ public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements Us
                 .exists();
 
         if (usernameExists) {
-
+            throw new BusinessException(ResultCode.CONFLICT, "用户名已存在");
         }
+
+
     }
 
     @Override
