@@ -20,6 +20,7 @@ public class UserController {
 
     @PostMapping("/register")
     public Result<UserVO> register(@Valid @RequestBody UserRegisterDTO userRegisterDTO) {
-
+        UserVO userVO = userService.register(userRegisterDTO);
+        return Result.ok(userVO);
     }
 }

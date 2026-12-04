@@ -1,0 +1,6 @@
+CREATE SEQUENCE app.seq_employee_no
+    START WITH 1
+    INCREMENT 1
+    MINVALUE 1
+    MAXVALUE 999
+    CYCLE;

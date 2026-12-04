@@ -6,9 +6,8 @@ import com.zhang.backend.user.dto.UserRegisterDTO;
 import com.zhang.backend.user.entity.User;
 import com.zhang.backend.user.vo.UserVO;
 
-public interface UserService extends IService<User> {
+public interface UserService {
 
     UserVO register(UserRegisterDTO userRegisterDTO);
 
-    UserVO login(UserLoginDTO userLoginDTO);
 }

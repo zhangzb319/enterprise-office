@@ -57,12 +57,12 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(DataIntegrityViolationException.class)
     public ResponseEntity<Result<Void>> handleDataIntegrityException(DataIntegrityViolationException e) {
         log.warn("数据库约束性冲突: {}", e.getMessage());
-        return ResponseEntity.status(ResultCode.CONFLICT.getCode()).body(Result.fail(ResultCode.CONFLICT.getCode(), "数据已存在"));
+        return ResponseEntity.status(ResultCode.CONFLICT.getCode()).body(Result.fail(ResultCode.CONFLICT.getCode(), "数据约束性限制"));
     }
 
     @ExceptionHandler(Exception.class)
     public ResponseEntity<Result<Void>> handleException(Exception e) {
-        log.error("系统未处理错误: {}", e);
+        log.error("系统未处理错误", e);
         return ResponseEntity.status(ResultCode.INTERNAL_ERROR.getCode()).body(Result.fail(ResultCode.INTERNAL_ERROR.getCode(), "系统内部错误"));
     }
 }
