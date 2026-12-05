@@ -10,4 +10,5 @@ public interface UserService {
 
     UserVO register(UserRegisterDTO userRegisterDTO);
 
+    UserVO login(UserLoginDTO userLoginDTO);
 }

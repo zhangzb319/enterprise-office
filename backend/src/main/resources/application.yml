@@ -26,3 +26,7 @@ mybatis-plus:
       logic-delete-field: deletedAt
       logic-delete-value: now()
       logic-not-delete-value: "null"
+
+jwt:
+  secret: ${JWT_SECRET}
+  expiration: 86400000
